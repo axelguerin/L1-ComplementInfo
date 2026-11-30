@@ -31,8 +31,27 @@ public class TestListe {
 		System.out.println("---------------------------");
 	}
 	
+	public static void testSommeListe() {
+		System.out.println("TEST SOMME LISTE");
+		ArrayList<Integer> listeA = new ArrayList<>();
+		listeA.add(5);
+		listeA.add(3);
+		listeA.add(7);
+		listeA.add(1);
+		ArrayList<Integer> listeB = new ArrayList<>();
+		listeB.add(2);
+		listeB.add(9);
+		listeB.add(4);
+		listeB.add(6);
+		System.out.println("listeA = " + listeA);
+		System.out.println("listeB = " + listeB);
+		System.out.println("sommeListe(listeA, listeB) = " + Liste.sommeListe(listeA, listeB));
+		System.out.println("---------------------------");
+	}
+	
 	public static void test() {
 		testSomme();
 		testConcat();
+		testSommeListe();
 	}
 }

@@ -14,9 +14,7 @@ public class Liste {
 	}
 	
 	public static ArrayList<Integer> concat(
-			ArrayList<Integer> listeA, 
-			ArrayList<Integer> listeB
-		) {
+			ArrayList<Integer> listeA, ArrayList<Integer> listeB) {
 		if (listeB.isEmpty()) {
 			return listeA;
 		} else {
@@ -24,6 +22,26 @@ public class Liste {
 			listeB.removeFirst();
 			listeA.add(e);
 			return concat(listeA, listeB);
+		}
+	}
+	
+	public static ArrayList<Integer> sommeListe(
+			ArrayList<Integer> listeA, ArrayList<Integer> listeB) {
+		ArrayList<Integer> resultat = new ArrayList<Integer>();
+		return sommeListeAux(listeA, listeB, resultat);
+	}
+	
+	public static ArrayList<Integer> sommeListeAux(
+			ArrayList<Integer> listeA, ArrayList<Integer> listeB, ArrayList<Integer> resultat) {
+		if (listeA.isEmpty() || listeB.isEmpty()) {
+			return resultat;
+		} else {
+			int eA = listeA.getFirst();
+			int eB = listeB.getFirst();
+			listeA.removeFirst();
+			listeB.removeFirst();
+			resultat.add(eA + eB);
+			return sommeListeAux(listeA, listeB, resultat);
 		}
 	}
 }
