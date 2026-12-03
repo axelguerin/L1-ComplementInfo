@@ -1,4 +1,4 @@
-package com;
+//package com;
 
 public class TestMath {
 	public static void testFactorielle() {

@@ -1,4 +1,4 @@
-package com;
+//package com;
 
 public class Math {
 	public static int factorielle(int n) {

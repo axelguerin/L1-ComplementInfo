@@ -1,4 +1,4 @@
-package com;
+//package com;
 
 import java.util.ArrayList;
 
@@ -49,9 +49,29 @@ public class TestListe {
 		System.out.println("---------------------------");
 	}
 	
+	public static void testEstPair() {
+	    System.out.println("TEST EST PAIR");
+		ArrayList<Integer> listeA = new ArrayList<>();
+		listeA.add(2);
+		listeA.add(6);
+		listeA.add(4);
+		listeA.add(8);
+		ArrayList<Integer> listeB = new ArrayList<>();
+		listeB.add(2);
+		listeB.add(6);
+		listeB.add(4);
+		listeB.add(5);
+		System.out.println("listeA = " + listeA);
+		System.out.println("estPair(listeA) = " + Liste.estPair(listeA));
+		System.out.println("listeB = " + listeB);
+		System.out.println("estPair(listeB) = " + Liste.estPair(listeB));
+		System.out.println("---------------------------");
+	}
+	
 	public static void test() {
 		testSomme();
 		testConcat();
 		testSommeListe();
+		testEstPair();
 	}
 }

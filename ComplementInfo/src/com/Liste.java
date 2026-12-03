@@ -1,4 +1,4 @@
-package com;
+//package com;
 
 import java.util.ArrayList;
 
@@ -43,5 +43,15 @@ public class Liste {
 			resultat.add(eA + eB);
 			return sommeListeAux(listeA, listeB, resultat);
 		}
+	}
+	
+	public static boolean estPair(ArrayList<Integer> liste) {
+	    if (liste.isEmpty()) {
+	        return true;
+	    } else {
+	        int e = liste.getFirst();
+	        liste.removeFirst();
+	        return (e % 2 == 0) && estPair(liste);
+	    }
 	}
 }
